@@ -51,7 +51,8 @@ h1{
     position:absolute;
     width:10rem;
     text-align:center;
-    right:-10rem;
+    right:0;
+    bottom:-9.5rem;
     background-color:var(--clr-3);
     border-radius:1rem;
     padding:.5rem;
@@ -143,4 +144,5 @@ label{
     content: '▎';
     margin-left: .1rem;
     animation: animateDot 1s linear infinite;
+
 }
